@@ -4,9 +4,12 @@
 
 # About Me
 
-**My name's Confucius40.. What else can i say?**
+**Serious programmer***
 
-**This GitHub is all in unseriousness, don't expect tools to be production ready, or awesome.. I just love coding!**
+
+
+
+*Except when it comes to being serious
 
 # Skills
 
